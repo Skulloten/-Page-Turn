@@ -7,23 +7,21 @@ PageTurn is a dedicated Android home screen launcher and e-reader application bu
 ---
 
 Core Philosophy
-•
-Distraction-Free Focus: Replaces the generic home launcher with a physical 3D bookshelf UI.
-•
-100% Offline & Privacy First: Zero network calls, no telemetry, no subscriptions, no ads, and no external AI services.
-•
-True Horizontal Pagination: Eliminates vertical scrolling across EPUB and TXT documents.
-•
-High-Performance Scanning: Multithreaded background scanning supporting broad directory paths, SD cards, and canonical path de-duplication.
+
+• Distraction-Free Focus: Replaces the generic home launcher with a physical 3D bookshelf UI.
+
+• 100% Offline & Privacy First: Zero network calls, no telemetry, no subscriptions, no ads, and no external AI services.
+
+• True Horizontal Pagination: Eliminates vertical scrolling across EPUB and TXT documents.
+
+• High-Performance Scanning: Multithreaded background scanning supporting broad directory paths, SD cards, and canonical path de-duplication.
 
 ---
 
  Minimum Operating System (OS)
-•
-Minimum OS Version: Android 6.0 / 6.0.1 Marshmallow (API Level 23)
-•
-Java Compatibility: Uses Java 8+ API desugaring (desugar_jdk_libs:2.1.4), enabling modern language features on older devices without breaking backwards compatibility.
-•
+• Minimum OS Version: Android 6.0 / 6.0.1 Marshmallow (API Level 23)
+• Java Compatibility: Uses Java 8+ API desugaring (desugar_jdk_libs:2.1.4), enabling modern language features on older devices without breaking backwards compatibility.
+
 
 
 ## How to Sideload PageTurn (APK Installation)
@@ -90,39 +88,50 @@ Inside these folders, you will find downloaded book sub-folders containing `.azw
 
 
 Supported OS Spectrum: Android 6.0 (API 23) all the way through Android 15 / 16+ (API 35/37).
+
 Minimum Hardware Requirements
-Hardware Component
-Minimum Spec
-Details / Notes
+
+
 Processor (CPU)
+
 1.0 GHz Single-Core or Dual-Core (ARMv7 / ARM64 / x86)
+
 Works on standard budget 32-bit and 64-bit mobile SoCs.
+
 System Memory (RAM)
+
 1 GB RAM (512 MB available)
+
 Uses android:largeHeap="true" in the manifest and dynamic LruCache allocation to prevent out-of-memory crashes on low-RAM legacy devices.
+
 App Storage
+
 ~25 MB available internal storage
+
 Base APK + internal Room database & cached thumbnail storage.
+
 Display
+
 Any resolution (QVGA 320x240 and up)
+
 Explicitly configured for all density screens (small, normal, large, xlarge). Works on E-Ink e-readers (Onyx Boox, Meebook, Kobo Android mods), phones, and tablets.
+
 Storage Access
+
 Internal Storage or MicroSD Card slot
+
 Requires local storage access (MANAGE_EXTERNAL_STORAGE / READ_EXTERNAL_STORAGE) to read .epub, .pdf, .cbz, and .txt files.🚀 Recommended Hardware (For Optimal 60 FPS Experience)
 
-•
-OS: Android 10 (API 29) or newer
 
-•
-Processor: Quad-core 1.5 GHz ARM64 or better (accelerates multi-threaded book scanning for large collections of 400+ books)
+• OS: Android 10 (API 29) or newer
 
-•
-RAM: 2 GB RAM or higher (allows faster PDF page rendering and smoother Jetpack Compose library scrolling)
+• Processor: Quad-core 1.5 GHz ARM64 or better (accelerates multi-threaded book scanning for large collections of 400+ books)
 
-•
-Display: 7.0"+ HD/FHD Tablet or E-Ink screen (1280x800 or 1920x1200 resolution)
+• RAM: 2 GB RAM or higher (allows faster PDF page rendering and smoother Jetpack Compose library scrolling)
+
+• Display: 7.0"+ HD/FHD Tablet or E-Ink screen (1280x800 or 1920x1200 resolution)
 
 
 
 
-*Piracy Warning* the creator  of this application accepts NO RESPONSIBILITY for anay litigations or legal processes resulting from the download of any media sourced in any way/shape/form for the use of this application.     in no way does the creator condone piracy of any type. please use this app responsibly.
+*Anti-Piracy Warning* the creator  of this application accepts NO RESPONSIBILITY for any litigations or legal processes resulting from the download of any media sourced in any way/shape/form for the use of this application.     in no way does the creator condone piracy of any type. please use this app responsibly.
