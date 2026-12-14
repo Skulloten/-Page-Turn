@@ -19,8 +19,11 @@ Core Philosophy
 ---
 
  Minimum Operating System (OS)
+
 • Minimum OS Version: Android 6.0 / 6.0.1 Marshmallow (API Level 23)
-• Java Compatibility: Uses Java 8+ API desugaring (desugar_jdk_libs:2.1.4), enabling modern language features on older devices without breaking backwards compatibility.
+
+
+• Java Compatibility: Uses Java 8+ API desugaring, enabling modern language features on older devices without breaking backwards compatibility.
 
 
 
