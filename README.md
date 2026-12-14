@@ -3,6 +3,9 @@
 *Page-turn is currently an open development application, please expect bugs and glitches as we work things out and progress to our final goal of reading for all*
 
 PageTurn is a dedicated Android home screen launcher and e-reader application built in Kotlin and Java. It transforms Android tablets, foldables, phones, and E-Ink devices (such as Onyx Boox) into dedicated, distraction-free reading environments.
+
+---
+
 Core Philosophy
 •
 Distraction-Free Focus: Replaces the generic home launcher with a physical 3D bookshelf UI.
@@ -12,6 +15,8 @@ Distraction-Free Focus: Replaces the generic home launcher with a physical 3D bo
 True Horizontal Pagination: Eliminates vertical scrolling across EPUB and TXT documents.
 •
 High-Performance Scanning: Multithreaded background scanning supporting broad directory paths, SD cards, and canonical path de-duplication.
+
+---
 
  Minimum Operating System (OS)
 •
