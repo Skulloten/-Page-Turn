@@ -8,7 +8,7 @@ PageTurn is a dedicated Android home screen launcher and e-reader application bu
 
 Core Philosophy
 
-• Distraction-Free Focus: Replaces the generic home launcher with a physical 3D bookshelf UI.
+• Distraction-Free Focus: Replaces the generic home launcher with a tiled bookshelf UI.
 
 • 100% Offline & Privacy First: Zero network calls, no telemetry, no subscriptions, no ads, and no external AI services.
 
