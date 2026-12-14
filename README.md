@@ -26,7 +26,7 @@ Core Philosophy
 • Java Compatibility: Uses Java 8+ API desugaring, enabling modern language features on older devices without breaking backwards compatibility.
 
 
-
+---
 ## How to Sideload PageTurn (APK Installation)
 
 Follow these steps to manually install PageTurn on any Android tablet, smartphone, or Amazon Fire tablet:
@@ -70,7 +70,7 @@ Open your computer's file explorer and navigate to the Kindle content folder:
 
 Inside these folders, you will find downloaded book sub-folders containing `.azw`, `.azw3`, `.mobi`, or `.kfx` files.
 
----
+
 
 ### Step 2: Convert Files to Supported Formats (`.epub` / `.pdf`)
 *PageTurn natively supports DRM-free `.epub`, `.pdf`, `.cbz`, and `.txt` formats.*
@@ -80,7 +80,7 @@ Inside these folders, you will find downloaded book sub-folders containing `.azw
 3. Select your books in Calibre, click **Convert books**, and select **EPUB** or **PDF** as the output format.
 4. Click **Save to disk** to export the DRM-free `.epub` files.
 
----
+
 
 ### Step 3: Transfer Converted Books to PageTurn
 1. Connect your Android tablet or e-reader to your computer using a USB cable.
@@ -89,7 +89,7 @@ Inside these folders, you will find downloaded book sub-folders containing `.azw
 4. Copy your converted `.epub` or `.pdf` files into either the **`Documents`** or **`Books`** folder on your tablet.
 5. Open **PageTurn** on your device and tap the **Refresh** button on the home screen. PageTurn will instantly index your files and build your tactile 3D library!
 
-
+---
 Supported OS Spectrum: Android 6.0 (API 23) all the way through Android 15 / 16+ (API 35/37).
 
 Minimum Hardware Requirements
@@ -113,6 +113,7 @@ App Storage
 
 Base APK + internal Room database & cached thumbnail storage.
 
+
 Display
 
 Any resolution (QVGA 320x240 and up)
@@ -123,7 +124,10 @@ Storage Access
 
 Internal Storage or MicroSD Card slot
 
-Requires local storage access (MANAGE_EXTERNAL_STORAGE / READ_EXTERNAL_STORAGE) to read .epub, .pdf, .cbz, and .txt files.🚀 Recommended Hardware (For Optimal 60 FPS Experience)
+Requires local storage access to read .epub, .pdf, .cbz, and .txt files.
+
+---
+Recommended Hardware (For Optimal 60 FPS Experience)
 
 
 • OS: Android 10 (API 29) or newer
